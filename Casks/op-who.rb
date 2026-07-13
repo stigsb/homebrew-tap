@@ -1,6 +1,6 @@
 cask "op-who" do
-  version "0.12.0"
-  sha256 "a800ee39bb7bd39700d0db20fdaa72dadd597b27d878ec9359c5bca1309f06a2"
+  version "0.12.1"
+  sha256 "f9d34928970b4723668f9b3268e2f9aca4ad03e423f327377f12ca6901803f34"
 
   url "https://github.com/stigsb/op-who/releases/download/v#{version}/op-who.zip"
   name "op-who"
